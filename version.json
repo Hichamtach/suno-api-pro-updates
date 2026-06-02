@@ -1,0 +1,15 @@
+{
+  "version": "3.1.0",
+  "channel": "stable",
+  "release_date": "2026-06-02",
+  "download_url": "https://example.com/downloads/suno-api-pro-latest.zip",
+  "changelog": [
+    "Initial release with multi-account support",
+    "License delivery pipeline (Warrior Plus / JVZoo)",
+    "Cross-platform installers (Windows EXE + macOS DMG)",
+    "Chrome extension for one-click cookie extraction",
+    "Dashboard with accounts, API keys, sales & settings"
+  ],
+  "min_version": "3.0.0",
+  "breaking": false
+}
